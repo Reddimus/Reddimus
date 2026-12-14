@@ -1,0 +1,58 @@
+# Kevin Martinez
+
+Software Engineer at RAVE Aerospace (embedded C, C++, Go). Incoming M.C.S. at UIUC.
+I write open-source C++23 libraries, Rust terminal software, and Neovim plugins.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=flat&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Reddimus)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kevim--cecs-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevim-cecs)
+
+## Selected Open Source
+
+| [**kettle**](https://github.com/Reddimus/kettle) · Rust · MIT | [**lazyvcs.nvim**](https://github.com/Reddimus/lazyvcs.nvim) · Lua · MIT |
+| --- | --- |
+| [<img src="https://raw.githubusercontent.com/Reddimus/kettle/main/docs/images/kettle-hero.png" alt="Kettle GPU terminal with split architecture preview" width="420" />](https://github.com/Reddimus/kettle)<br>GPU-accelerated terminal for macOS and Linux with tabs, splits, session restore, and inline media previews. | [<img src="https://raw.githubusercontent.com/Reddimus/lazyvcs.nvim/main/.github/images/hero.webp" alt="LazyVCS Neovim source control sidebar and live diff" width="420" />](https://github.com/Reddimus/lazyvcs.nvim)<br>Native Git and Subversion workflow for Neovim with live editable diffs, branch compare, and blame. |
+
+| [**spc-cpp**](https://github.com/Reddimus/spc-cpp) · C++23 · MIT | [**kalshi-cpp**](https://github.com/Reddimus/kalshi-cpp) · C++23 · MIT |
+| --- | --- |
+| [<img src="https://raw.githubusercontent.com/Reddimus/spc-cpp/main/docs/assets/outlook-overview.png" alt="NOAA SPC Day 2 severe weather outlook map parsed with spc-cpp" width="420" />](https://github.com/Reddimus/spc-cpp)<br>NOAA Storm Prediction Center client and CLI for convective/fire outlooks, watches, and storm reports. | [<img src="https://raw.githubusercontent.com/Reddimus/kalshi-cpp/main/docs/images/stream_orderbook.gif" alt="kalshi-cpp live WebSocket order book stream" width="420" />](https://github.com/Reddimus/kalshi-cpp)<br>Typed REST and reconnecting WebSocket client for Kalshi's Predictions API, generated from OpenAPI and AsyncAPI specs. Available on vcpkg. |
+
+## Professional Work
+
+| Organization | Role | Focus |
+| --- | --- | --- |
+| [**RAVE Aerospace**](https://www.rave.aero) | Software Engineer | Embedded C, platform C++, and Go microservices delivering flight data over REST, MQTT, TCP, and UDP for in-flight entertainment systems. |
+| [**Viking Termite**](https://vikingfumigation.com) | Software Architect (Contract) | Bilingual EN/ES Next.js and Firebase web platform ([vikingfumigation.com](https://vikingfumigation.com)) with role-based access, admin console, and hardened Firestore/CSP security. |
+
+## Open Source Map
+
+```mermaid
+flowchart LR
+    root["Reddimus"] --> markets["Markets (C++23)"]
+    root --> weather["Weather & Climate (C++23)"]
+    root --> tools["Developer Tools"]
+
+    markets --> kalshi["kalshi-cpp"]
+    markets --> poly["polymarket-cpp"]
+    markets --> alpaca["alpaca-markets-cpp"]
+
+    weather --> spc["spc-cpp"]
+    weather --> nws["nws-cpp"]
+    weather --> ncei["ncei-cpp"]
+    weather --> om["open-meteo-cpp"]
+    weather --> grib["grib-cpp"]
+
+    tools --> kettle["kettle (Rust)"]
+    tools --> lazyvcs["lazyvcs.nvim (Lua)"]
+```
+
+| Area | Repositories |
+| --- | --- |
+| **Markets (C++23)** | [`kalshi-cpp`](https://github.com/Reddimus/kalshi-cpp) · [`polymarket-cpp`](https://github.com/Reddimus/polymarket-cpp) · [`alpaca-markets-cpp`](https://github.com/Reddimus/alpaca-markets-cpp) |
+| **Weather & Climate (C++23)** | [`spc-cpp`](https://github.com/Reddimus/spc-cpp) · [`nws-cpp`](https://github.com/Reddimus/nws-cpp) · [`ncei-cpp`](https://github.com/Reddimus/ncei-cpp) · [`open-meteo-cpp`](https://github.com/Reddimus/open-meteo-cpp) · [`grib-cpp`](https://github.com/Reddimus/grib-cpp) |
+| **Developer Tools** | [`kettle`](https://github.com/Reddimus/kettle) · [`lazyvcs.nvim`](https://github.com/Reddimus/lazyvcs.nvim) |
+
+## Sponsor
+
+If these libraries or tools save you time, you can support ongoing maintenance, upstream API spec updates, and cross-platform releases through GitHub Sponsors.
+
+[![Sponsor @Reddimus](https://img.shields.io/badge/Sponsor-%40Reddimus-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Reddimus)
