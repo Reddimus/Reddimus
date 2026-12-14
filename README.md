@@ -1,6 +1,6 @@
 # Kevin Martinez
 
-Software Engineer at RAVE Aerospace (embedded C, C++, Go). Incoming M.C.S. at UIUC.
+SWE @ RAVE Aerospace | CS @ UIUC  
 I write open-source C++23 libraries, Rust terminal software, and Neovim plugins.
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=flat&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Reddimus)
@@ -10,24 +10,24 @@ I write open-source C++23 libraries, Rust terminal software, and Neovim plugins.
 
 <table>
   <tr>
-    <td colspan="3">
+    <td width="50%" valign="top">
       <a href="https://github.com/Reddimus/kalshi-cpp"><strong>kalshi-cpp</strong></a> · C++23 · MIT · vcpkg<br>
-      <sub>Typed REST and reconnecting WebSocket client for Kalshi's Predictions API, generated from OpenAPI and AsyncAPI specs.</sub><br><br>
-      <a href="https://github.com/Reddimus/kalshi-cpp"><img src="https://raw.githubusercontent.com/Reddimus/kalshi-cpp/main/docs/images/stream_orderbook.gif" alt="kalshi-cpp live WebSocket order book stream" width="100%" /></a>
+      <a href="https://github.com/Reddimus/kalshi-cpp"><img src="assets/kalshi-live-market.png" alt="Live Kalshi S&P 500 prediction market and orderbook snapshot via kalshi-cpp" width="100%" /></a><br>
+      <sub>Typed REST and reconnecting WebSocket client for Kalshi's Predictions API, generated from OpenAPI and AsyncAPI specs.</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Reddimus/spc-cpp"><strong>spc-cpp</strong></a> · C++23 · MIT<br>
       <a href="https://github.com/Reddimus/spc-cpp"><img src="https://raw.githubusercontent.com/Reddimus/spc-cpp/main/docs/assets/outlook-overview.png" alt="NOAA SPC Day 2 severe weather outlook map parsed with spc-cpp" width="100%" /></a><br>
       <sub>NOAA Storm Prediction Center client and CLI for convective/fire outlooks, watches, and storm reports.</sub>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/Reddimus/kettle"><strong>kettle</strong></a> · Rust · MIT<br>
       <a href="https://github.com/Reddimus/kettle"><img src="https://raw.githubusercontent.com/Reddimus/kettle/main/docs/images/kettle-hero.png" alt="Kettle GPU terminal with split architecture preview" width="100%" /></a><br>
       <sub>GPU-accelerated terminal for macOS and Linux with tabs, splits, session restore, and inline media previews.</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Reddimus/lazyvcs.nvim"><strong>lazyvcs.nvim</strong></a> · Lua · MIT<br>
       <a href="https://github.com/Reddimus/lazyvcs.nvim"><img src="https://raw.githubusercontent.com/Reddimus/lazyvcs.nvim/main/.github/images/hero.webp" alt="LazyVCS Neovim source control sidebar and live diff" width="100%" /></a><br>
       <sub>Native Git and Subversion workflow for Neovim with live editable diffs, branch compare, and blame.</sub>
