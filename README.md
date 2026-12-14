@@ -46,22 +46,9 @@ I write open-source C++23 libraries, Rust terminal software, and Neovim plugins.
 
 ```mermaid
 flowchart LR
-    root["Reddimus"] --> markets["Markets (C++23)"]
-    root --> weather["Weather & Climate (C++23)"]
-    root --> tools["Developer Tools"]
-
-    markets --> kalshi["kalshi-cpp"]
-    markets --> poly["polymarket-cpp"]
-    markets --> alpaca["alpaca-markets-cpp"]
-
-    weather --> spc["spc-cpp"]
-    weather --> nws["nws-cpp"]
-    weather --> ncei["ncei-cpp"]
-    weather --> om["open-meteo-cpp"]
-    weather --> grib["grib-cpp"]
-
-    tools --> kettle["kettle (Rust)"]
-    tools --> lazyvcs["lazyvcs.nvim (Lua)"]
+    root["Reddimus"] --> markets["Markets (C++23)<br/>kalshi-cpp · polymarket-cpp · alpaca-markets-cpp"]
+    root --> weather["Weather & Climate (C++23)<br/>spc-cpp · nws-cpp · ncei-cpp · open-meteo-cpp · grib-cpp"]
+    root --> tools["Developer Tools<br/>kettle (Rust) · lazyvcs.nvim (Lua)"]
 ```
 
 | Area | Repositories |
