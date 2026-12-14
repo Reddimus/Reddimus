@@ -39,8 +39,9 @@ I write open-source C++23 libraries, Rust terminal software, and Neovim plugins.
 
 | Organization | Role | Focus |
 | --- | --- | --- |
-| [**RAVE Aerospace**](https://www.rave.aero) | Software Engineer | Embedded C, platform C++, and Go microservices delivering flight data over REST, MQTT, TCP, and UDP for in-flight entertainment systems. |
+| [**RAVE Aerospace**](https://www.rave.aero) *(formerly [Safran Passenger Innovations](https://www.safran-group.com/companies/safran-passenger-innovations))* | Software Engineer | Embedded C, platform C++, and Go microservices delivering flight data over REST, MQTT, TCP, and UDP for in-flight entertainment systems. |
 | [**Viking Termite**](https://vikingfumigation.com) | Software Architect (Contract) | Bilingual EN/ES Next.js and Firebase web platform ([vikingfumigation.com](https://vikingfumigation.com)) with role-based access, admin console, and hardened Firestore/CSP security. |
+| [**Minimal Company**](https://minimalcompany.com) | Software Engineer Intern | Android 14+ utility apps in Kotlin and Jetpack Compose, shared UI library, and C++ AOSP display-stack frame-rate optimization. |
 
 ## Open Source Map
 
