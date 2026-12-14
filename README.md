@@ -8,13 +8,32 @@ I write open-source C++23 libraries, Rust terminal software, and Neovim plugins.
 
 ## Selected Open Source
 
-| [**kettle**](https://github.com/Reddimus/kettle) · Rust · MIT | [**lazyvcs.nvim**](https://github.com/Reddimus/lazyvcs.nvim) · Lua · MIT |
-| --- | --- |
-| [<img src="https://raw.githubusercontent.com/Reddimus/kettle/main/docs/images/kettle-hero.png" alt="Kettle GPU terminal with split architecture preview" width="420" />](https://github.com/Reddimus/kettle)<br>GPU-accelerated terminal for macOS and Linux with tabs, splits, session restore, and inline media previews. | [<img src="https://raw.githubusercontent.com/Reddimus/lazyvcs.nvim/main/.github/images/hero.webp" alt="LazyVCS Neovim source control sidebar and live diff" width="420" />](https://github.com/Reddimus/lazyvcs.nvim)<br>Native Git and Subversion workflow for Neovim with live editable diffs, branch compare, and blame. |
-
-| [**spc-cpp**](https://github.com/Reddimus/spc-cpp) · C++23 · MIT | [**kalshi-cpp**](https://github.com/Reddimus/kalshi-cpp) · C++23 · MIT |
-| --- | --- |
-| [<img src="https://raw.githubusercontent.com/Reddimus/spc-cpp/main/docs/assets/outlook-overview.png" alt="NOAA SPC Day 2 severe weather outlook map parsed with spc-cpp" width="420" />](https://github.com/Reddimus/spc-cpp)<br>NOAA Storm Prediction Center client and CLI for convective/fire outlooks, watches, and storm reports. | [<img src="https://raw.githubusercontent.com/Reddimus/kalshi-cpp/main/docs/images/stream_orderbook.gif" alt="kalshi-cpp live WebSocket order book stream" width="420" />](https://github.com/Reddimus/kalshi-cpp)<br>Typed REST and reconnecting WebSocket client for Kalshi's Predictions API, generated from OpenAPI and AsyncAPI specs. Available on vcpkg. |
+<table>
+  <tr>
+    <td colspan="3">
+      <a href="https://github.com/Reddimus/kalshi-cpp"><strong>kalshi-cpp</strong></a> · C++23 · MIT · vcpkg<br>
+      <sub>Typed REST and reconnecting WebSocket client for Kalshi's Predictions API, generated from OpenAPI and AsyncAPI specs.</sub><br><br>
+      <a href="https://github.com/Reddimus/kalshi-cpp"><img src="https://raw.githubusercontent.com/Reddimus/kalshi-cpp/main/docs/images/stream_orderbook.gif" alt="kalshi-cpp live WebSocket order book stream" width="100%" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Reddimus/spc-cpp"><strong>spc-cpp</strong></a> · C++23 · MIT<br>
+      <a href="https://github.com/Reddimus/spc-cpp"><img src="https://raw.githubusercontent.com/Reddimus/spc-cpp/main/docs/assets/outlook-overview.png" alt="NOAA SPC Day 2 severe weather outlook map parsed with spc-cpp" width="100%" /></a><br>
+      <sub>NOAA Storm Prediction Center client and CLI for convective/fire outlooks, watches, and storm reports.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Reddimus/kettle"><strong>kettle</strong></a> · Rust · MIT<br>
+      <a href="https://github.com/Reddimus/kettle"><img src="https://raw.githubusercontent.com/Reddimus/kettle/main/docs/images/kettle-hero.png" alt="Kettle GPU terminal with split architecture preview" width="100%" /></a><br>
+      <sub>GPU-accelerated terminal for macOS and Linux with tabs, splits, session restore, and inline media previews.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Reddimus/lazyvcs.nvim"><strong>lazyvcs.nvim</strong></a> · Lua · MIT<br>
+      <a href="https://github.com/Reddimus/lazyvcs.nvim"><img src="https://raw.githubusercontent.com/Reddimus/lazyvcs.nvim/main/.github/images/hero.webp" alt="LazyVCS Neovim source control sidebar and live diff" width="100%" /></a><br>
+      <sub>Native Git and Subversion workflow for Neovim with live editable diffs, branch compare, and blame.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Professional Work
 
