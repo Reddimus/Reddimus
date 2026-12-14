@@ -44,12 +44,11 @@ I write open-source C++23 libraries, Rust terminal software, and Neovim plugins.
 
 ## Open Source Map
 
-```mermaid
-flowchart LR
-    root["Reddimus"] --> markets["Markets (C++23)<br/>kalshi-cpp · polymarket-cpp · alpaca-markets-cpp"]
-    root --> weather["Weather & Climate (C++23)<br/>spc-cpp · nws-cpp · ncei-cpp · open-meteo-cpp · grib-cpp"]
-    root --> tools["Developer Tools<br/>kettle (Rust) · lazyvcs.nvim (Lua)"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/open-source-map-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/open-source-map-light.svg" />
+  <img alt="Reddimus Open Source Map" src="assets/open-source-map-dark.svg" width="100%" />
+</picture>
 
 | Area | Repositories |
 | --- | --- |

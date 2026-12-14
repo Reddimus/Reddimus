@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" width="840" height="184" role="img" aria-label="Reddimus Open Source Map">
+  <defs>
+    <style>
+      .title { font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+      .cat { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .repos { font: 400 12px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; fill: #59636e; }
+      .edge { fill: none; stroke: #d0d7de; stroke-width: 1.75; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="183" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+
+  <!-- Root node -->
+  <rect x="24" y="68" width="124" height="48" rx="8" fill="#f6f8fa" stroke="#0969da" stroke-width="1.5"/>
+  <text x="86" y="97" text-anchor="middle" class="title">@Reddimus</text>
+
+  <!-- Edges -->
+  <path class="edge" d="M 148 92 C 192 92, 192 36, 236 36"/>
+  <path class="edge" d="M 148 92 L 236 92"/>
+  <path class="edge" d="M 148 92 C 192 92, 192 148, 236 148"/>
+
+  <!-- Branch 1: Markets -->
+  <rect x="236" y="14" width="580" height="44" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="254" cy="36" r="5" fill="#f34b7d"/>
+  <text x="268" y="32" class="cat" fill="#1f2328">Markets (C++23)</text>
+  <text x="268" y="48" class="repos">kalshi-cpp · polymarket-cpp · alpaca-markets-cpp</text>
+
+  <!-- Branch 2: Weather & Climate -->
+  <rect x="236" y="70" width="580" height="44" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="254" cy="92" r="5" fill="#0969da"/>
+  <text x="268" y="88" class="cat" fill="#1f2328">Weather &amp; Climate (C++23)</text>
+  <text x="268" y="104" class="repos">spc-cpp · nws-cpp · ncei-cpp · open-meteo-cpp · grib-cpp</text>
+
+  <!-- Branch 3: Developer Tools -->
+  <rect x="236" y="126" width="580" height="44" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="254" cy="148" r="5" fill="#dea584"/>
+  <text x="268" y="144" class="cat" fill="#1f2328">Developer Tools (Rust · Lua)</text>
+  <text x="268" y="160" class="repos">kettle · lazyvcs.nvim</text>
+</svg>
